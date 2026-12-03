@@ -1,6 +1,6 @@
 cask "age-plugin-icloud" do
-  version "0.2.1"
-  sha256 "d7c50a37397cb1411c2ea1208757b09fe7f49fa976f4689f89470f17931afc79"
+  version "0.2.2"
+  sha256 "65ec0dc10a1d60b599538c8063a9cd5bebf62fe6ff60921707eb6966c4565aba"
 
   url "https://github.com/lstoll/icloud-keys/releases/download/age-plugin-icloud-v#{version}/age-plugin-icloud-#{version}-darwin.zip"
   name "age-plugin-icloud"
