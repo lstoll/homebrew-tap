@@ -1,6 +1,6 @@
 cask "icloud-ssh-agent" do
-  version "0.1.4"
-  sha256 "06264efe0f8e0d9ba76170173556e41c4d28fad714d4cfd50ab0cf6d26ce9b82" # updated by release workflow
+  version "0.2.0"
+  sha256 "5124e1bde763c7bcfe97fc2c3b4da41c7eda4ee876f05e810c0c86bd176b3d77" # updated by release workflow
 
   url "https://github.com/lstoll/icloud-keys/releases/download/icloud-ssh-agent-v#{version}/icloud-ssh-agent-#{version}-darwin.zip"
   name "icloud-ssh-agent"
